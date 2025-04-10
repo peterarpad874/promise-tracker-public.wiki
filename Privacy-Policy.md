@@ -1,27 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - [Your App Name]</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-    }
-    h1, h2 {
-      color: #2c3e50;
-    }
-    code {
-      background: #f2f2f2;
-      padding: 2px 6px;
-      border-radius: 4px;
-    }
-  </style>
-</head>
 <body>
   <h1>Privacy Policy</h1>
   <p><strong>Effective Date:</strong> 2025.04.10 </p>
